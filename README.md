@@ -4,6 +4,13 @@
 ![DAX](https://img.shields.io/badge/DAX-00599C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query-008080?style=for-the-badge&logo=microsoft&logoColor=white)
 
+## 🖼️ Dashboard Screenshots
+
+### Executive Overview & Operational Analytics
+![Coffee Shop Sales Dashboard Banner](https://drive.google.com/thumbnail?id=1AbmD4HR2y2R_jRLb_J1_2AlNxvsGjW_H&sz=w1000)
+
+> *Note: Click the thumbnail above or view the repository files to see full-resolution dashboard previews.*
+> 
 ## 📌 Project Overview
 This project was developed as part of my **1st Data Analytics Internship**. The primary goal was to transform raw transactional data into interactive, actionable business intelligence using **Power BI**. 
 
