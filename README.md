@@ -7,7 +7,7 @@
 ## 🖼️ Dashboard Screenshots
 
 ### Executive Overview & Operational Analytics
-![Coffee Shop Sales Dashboard Banner](https://drive.google.com/drive/folders/1AbmD4HR2y2R_jRLb_J1_2AlNxvsGjW_H)
+(https://drive.google.com/drive/folders/1AbmD4HR2y2R_jRLb_J1_2AlNxvsGjW_H)
 
 > *Note: Click the thumbnail above or view the repository files to see full-resolution dashboard previews.*
 > 
